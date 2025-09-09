@@ -1,0 +1,3498 @@
+{
+    "PT29": {
+        "codigo": "PT29",
+        "nombre": "JAVIER REVELO",
+        "placa": "PAC2269",
+        "compania": "TRANSDESEX CIA. LTDA.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "401790290",
+        "celular": "990774800",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 14:23:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "4": {
+        "codigo": "4",
+        "nombre": "CRISTIAN SANTIAGO LAMAR CHISAGUANO",
+        "placa": "PCI4605",
+        "compania": "AVENTURTRANS S.A.",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "1721972634",
+        "celular": "983304191",
+        "observaciones": "JC 03-02-23 SE TERMINA LA RELACIÓN LABORAL CON LA CÍA LOPEZEXPRESS INDEFINIDAMENTE",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT38": {
+        "codigo": "PT38",
+        "nombre": "JONATHAN LOOR",
+        "placa": "PAD1236",
+        "compania": "COMPAÑÍA TRANSPORTE DE CARGA PESADA TRANSPORTE GUILLEN & BRAVO GUIBRASA S. A.",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "969763289",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-05 12:11:36",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Interno",
+                "color": "azul",
+                "fecha": "2025-09-05 13:11:31",
+                "destino": ""
+            }
+        ],
+        "asignado": true
+    },
+    "PT50": {
+        "codigo": "PT50",
+        "nombre": "OSCAR DAVID SANGUCHO GUAYANAY",
+        "placa": "QAA2908",
+        "compania": "CABRERA QUITO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "991654611",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-05 13:10:20",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "interno ",
+                "color": "azul",
+                "fecha": "2025-09-05 19:56:27",
+                "destino": "Esmeraldas "
+            }
+        ],
+        "asignado": true
+    },
+    "PT51": {
+        "codigo": "PT51",
+        "nombre": "DARWIN LOOR",
+        "placa": "TBX0887",
+        "compania": "COMPAÑÍA TRANSPORTE DE CARGA PESADA TRANSPORTE GUILLEN & BRAVO GUIBRASA S. A.",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "999402251",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-05 13:13:39",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "interno",
+                "color": "azul",
+                "fecha": "2025-09-08 12:59:24",
+                "destino": "Guayaquil ",
+                "turno": "2025-09-05 13:13:39",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "PT53": {
+        "codigo": "PT53",
+        "nombre": "CARLOS GUZMAN",
+        "placa": "PBG1159",
+        "compania": "TRANSPORT Y LOGISTIC PRIME TLPRIME S.A",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "221810132",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [
+            {
+                "texto": "provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-03 11:26:59"
+            },
+            {
+                "texto": "provincia",
+                "color": "rojo",
+                "fecha": "2025-09-03 11:28:16"
+            }
+        ],
+        "asignado": true
+    },
+    "PT54": {
+        "codigo": "PT54",
+        "nombre": "LUIS GUEVARA",
+        "placa": "PVF0694",
+        "compania": "TRANSPORT Y LOGISTIC PRIME TLPRIME S.A",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "923738844",
+        "celular": "960203252",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT55": {
+        "codigo": "PT55",
+        "nombre": "CARLOS JOEL MERA MEZA",
+        "placa": "UBJ0087",
+        "compania": "TRANSPORT Y LOGISTIC PRIME TLPRIME S.A",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "990785085",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT56": {
+        "codigo": "PT56",
+        "nombre": "BYRON NEY MINDIOLA VECERRIN",
+        "placa": "GKZ0437",
+        "compania": "TRANSPORT Y LOGISTIC PRIME TLPRIME S.A",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "912036860",
+        "celular": "995789904",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT57": {
+        "codigo": "PT57",
+        "nombre": "LUIS ENRIQUE FIGUEROA CEDEÑO",
+        "placa": "GJH0905",
+        "compania": "TRANSPORT Y LOGISTIC PRIME TLPRIME S.A",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1307696862",
+        "celular": "983321545",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T12": {
+        "codigo": "T12",
+        "nombre": "MAURO GUAMAN ",
+        "placa": "PAA4433",
+        "compania": "CABRERA QUITO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "960266687",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 14:23:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "PROVINCIA ",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:11:37",
+                "destino": "QUITO ",
+                "turno": "2025-09-08 14:23:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "T22": {
+        "codigo": "T22",
+        "nombre": "EDWIN ESPINOZA ",
+        "placa": "PAC2352",
+        "compania": "CABRERA QUITO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "991594500",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T59": {
+        "codigo": "T59",
+        "nombre": "JORGE CERÓN",
+        "placa": "PAC2059",
+        "compania": "TRANSIEMPRE CHARITO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "992126953",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T84": {
+        "codigo": "T84",
+        "nombre": "CARLOS HENRY MUÑOZ",
+        "placa": "PAC1315",
+        "compania": "CABRERA QUITO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1710549873",
+        "celular": "986934875",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 11:59:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:23:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-04 14:09:08"
+            }
+        ],
+        "asignado": true
+    },
+    "T85": {
+        "codigo": "T85",
+        "nombre": "JOSE MASAPANTA",
+        "placa": "XAA1855",
+        "compania": "LASSCARGO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "501808380",
+        "celular": "985472303",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T88": {
+        "codigo": "T88",
+        "nombre": "LORGIO CABRERA ",
+        "placa": "JAA1727",
+        "compania": "CABRERA QUITO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1712900362",
+        "celular": "0969055343",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 14:23:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "PROVINCIA",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:12:36",
+                "destino": "QUITO ",
+                "turno": "2025-09-08 14:23:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "T92": {
+        "codigo": "T92",
+        "nombre": "ISRAEL CHANGO",
+        "placa": "PAE3414",
+        "compania": "PAREDES Y VARGAS",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1792445787001",
+        "celular": "988181091",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 11:59:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-04 14:09:02"
+            }
+        ],
+        "asignado": true
+    },
+    "T95": {
+        "codigo": "T95",
+        "nombre": "ALBERTO MORAN",
+        "placa": "JAA2216",
+        "compania": "CABRERA QUITO",
+        "tipo": "TRAILERES",
+        "status": "ACTIVO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1712900362",
+        "celular": "969250345",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 11:59:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:23:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-05 11:59:16",
+                "destino": "Manabi "
+            }
+        ],
+        "asignado": true
+    },
+    "98": {
+        "codigo": "98",
+        "nombre": "JOSE CABRERA",
+        "placa": "PAA8653",
+        "compania": "SILCAHE",
+        "tipo": "MULAS",
+        "status": "ACTIVO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "986860046",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "222": {
+        "codigo": "222",
+        "nombre": "LUIS BENITEZ",
+        "placa": "XAA1634",
+        "compania": "LASSCARGO",
+        "tipo": "MULAS",
+        "status": "ACTIVO",
+        "tonelaje": "20,00 TN",
+        "longitud": "7,5",
+        "cedula": "",
+        "celular": "980440077",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:01:50",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:00:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:26:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-03 11:28:47"
+            }
+        ],
+        "asignado": true
+    },
+    "278": {
+        "codigo": "278",
+        "nombre": "JEOVANNY HERRERA",
+        "placa": "PAB8273",
+        "compania": "PAREDES Y VARGAS",
+        "tipo": "MULAS",
+        "status": "ACTIVO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "1792445787001",
+        "celular": "998797872",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:04:42",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:26:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-03 11:30:37"
+            }
+        ],
+        "asignado": true
+    },
+    "114": {
+        "codigo": "114",
+        "nombre": "FRANKLIN YANCHALIQUIN",
+        "placa": "PJQ0253",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "995805029",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 11:42:36",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "143": {
+        "codigo": "143",
+        "nombre": "SEGUNDO TABANGO",
+        "placa": "PBJ4408",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "1715816615",
+        "celular": "982718146",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:10:36",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:00:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-04 14:11:50"
+            }
+        ],
+        "asignado": true
+    },
+    "296": {
+        "codigo": "296",
+        "nombre": "NELSON CAIZA",
+        "placa": "XCB0152",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "502428782",
+        "celular": "992871438",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 12:02:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "297": {
+        "codigo": "297",
+        "nombre": "EDWIN PATRICIO CAIZA VALLADARES",
+        "placa": "MBA1078",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "MULAS ",
+        "status": "ACTIVO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "1720775483",
+        "celular": "997593896",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "313": {
+        "codigo": "313",
+        "nombre": "RAFAEL QUILLPI/MAURO DAVID TENESACA GÓMEZ",
+        "placa": "AAA6140",
+        "compania": "1000TIÑOYHNOS",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "14,00 TN",
+        "longitud": "",
+        "cedula": "103836771",
+        "celular": "986756894",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:10:21",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "331": {
+        "codigo": "331",
+        "nombre": "FRANKLIN MOLINA",
+        "placa": "BBI0792",
+        "compania": "TRANSVENDAVAL",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "14,00 TN",
+        "longitud": "",
+        "cedula": "2300030703",
+        "celular": "962603039",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "341": {
+        "codigo": "341",
+        "nombre": "HENDRY AIMACAÑA",
+        "placa": "PBO8775",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "14,00 TN",
+        "longitud": "",
+        "cedula": "1713665568",
+        "celular": "967580831",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "PROVINCIA ",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:15:36",
+                "destino": "LOJA",
+                "turno": "2025-09-08 14:27:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "32": {
+        "codigo": "32",
+        "nombre": "ALEJANDRO PEREZ",
+        "placa": "TDN0009",
+        "compania": "AVENTURTRANS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "997786196",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "41": {
+        "codigo": "41",
+        "nombre": "SEGUNDO MANUEL MESIAS QUILCA QUITO",
+        "placa": "PIA0762",
+        "compania": "AVENTURTRANS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "1710317007",
+        "celular": "979500015/0987585563",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:12:44",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:00:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "46": {
+        "codigo": "46",
+        "nombre": "SEGUNDO ERNESTO GUANOLUISA",
+        "placa": "PAC8345",
+        "compania": "TRANSCUVIC",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "994151872",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "75": {
+        "codigo": "75",
+        "nombre": "JULIO SALAZAR",
+        "placa": "PAC9379",
+        "compania": "SALENZUL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "998046143",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 13:08:07",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-03 23:45:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-03 00:25:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:02:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "78": {
+        "codigo": "78",
+        "nombre": "LUIS LLANO",
+        "placa": "PAA8466",
+        "compania": "TRANSCUVIC",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "8.0",
+        "cedula": "1707143259",
+        "celular": "962656666",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 15:40:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-03 11:40:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "360": {
+        "codigo": "360",
+        "nombre": "LUIS PATRACIO MENA",
+        "placa": "LBB6913",
+        "compania": "TRANSEGURAPID",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "202225538",
+        "celular": "989058674",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 14:20:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "402": {
+        "codigo": "402",
+        "nombre": "JOSE TAXI",
+        "placa": "TCJ0794",
+        "compania": "TRUCKYMAN S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "6,4",
+        "cedula": "1715996631",
+        "celular": "985826453",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "412": {
+        "codigo": "412",
+        "nombre": "XAVIER SILVA",
+        "placa": "PAC1867",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7",
+        "cedula": "",
+        "celular": "967730008",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:07:24",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "415": {
+        "codigo": "415",
+        "nombre": "FRANCISCO CHIRIGUAYA",
+        "placa": "GBP9721",
+        "compania": "TRANSPORTE MARIA MAGDALENA S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "6,8",
+        "cedula": "",
+        "celular": "962138160",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 12:02:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "416": {
+        "codigo": "416",
+        "nombre": "MARLON SUAREZ VERA",
+        "placa": "GBP9735",
+        "compania": "TRANSPORTE MARIA MAGDALENA S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "939642324",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 12:00:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:30:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "azul",
+                "fecha": "2025-09-09 09:23:54",
+                "destino": "GYE ",
+                "turno": "2025-09-08 14:30:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "418": {
+        "codigo": "418",
+        "nombre": "JACKSON MENDOZA",
+        "placa": "GBP2342",
+        "compania": "TRANSPORTE MARIA MAGDALENA S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "991875580",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 11:17:46",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "421": {
+        "codigo": "421",
+        "nombre": "LUIS ALBERTO CRUZ",
+        "placa": "GBP9872",
+        "compania": "MARIA LORENA ARCE VELESACA",
+        "tipo": "PEQUEÑOS ",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "989754882",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:12:16",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:00:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 14:12:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "interno ",
+                "color": "azul",
+                "fecha": "2025-09-04 14:12:47"
+            }
+        ],
+        "asignado": true
+    },
+    "423": {
+        "codigo": "423",
+        "nombre": "SEGUNDO RAFAEL BORJA TRONCOSO",
+        "placa": "PAD1621",
+        "compania": "AVENTURTRANS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.4",
+        "cedula": "502052343",
+        "celular": "984020520",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:05:59",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "433": {
+        "codigo": "433",
+        "nombre": "FELIPE RIVERA",
+        "placa": "PAE1314",
+        "compania": "COMPAÑIA DE TRANSPORTE DE CARGA PESADA Y EXTRAPESADA SEGLOGISCAR S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "999325037",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "435": {
+        "codigo": "435",
+        "nombre": "FRANKLIN MOLINA ",
+        "placa": "PAD1724",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "10,00 TN",
+        "longitud": "",
+        "cedula": "400586699",
+        "celular": "995234709",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "439": {
+        "codigo": "439",
+        "nombre": "MANUEL QUISHPI PILATAXI",
+        "placa": "PCD6034",
+        "compania": "TRANSPORTE DE CARGA PESADA INTERNACIONAL TRANSDIEFRAN S.A",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "10,00 TN",
+        "longitud": "6.5",
+        "cedula": "1718896762",
+        "celular": "995445788",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "441": {
+        "codigo": "441",
+        "nombre": "LUIS CHASILOA",
+        "placa": "PAE2411",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "1802699403",
+        "celular": "0997554999",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "448": {
+        "codigo": "448",
+        "nombre": "ENNER ORTEGA / IVAN GONZALEZ",
+        "placa": "PAE1973",
+        "compania": "COOP 18 DE NOVIEMBRE",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "11,80 TN",
+        "longitud": "7.5",
+        "cedula": "",
+        "celular": "0969054059/0998140069",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:06:39",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "457": {
+        "codigo": "457",
+        "nombre": "KEVIN LIMA ORDOÑEZ",
+        "placa": "HBA2124",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7",
+        "cedula": "2350222572",
+        "celular": "994302755",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "465": {
+        "codigo": "465",
+        "nombre": "ANGEL ROGELIO MORETA MORETA",
+        "placa": "XBY0773",
+        "compania": "LASSCARGO",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7",
+        "cedula": "502700974",
+        "celular": "980223425",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "466": {
+        "codigo": "466",
+        "nombre": "JAIRON EDUARDO BAJAÑA MONCADA",
+        "placa": "GBP7908",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "14,00 TN",
+        "longitud": "7",
+        "cedula": "925287344",
+        "celular": "980167359",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "469": {
+        "codigo": "469",
+        "nombre": "MANUEL QUISHPI PILATAXI",
+        "placa": "PCD6034",
+        "compania": "TRANSPORTE PESADO HEAVYTRUCK S.A",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "10,00 TN",
+        "longitud": "6.5",
+        "cedula": "1718896762",
+        "celular": "995445788",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:10:53",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:00:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "473": {
+        "codigo": "473",
+        "nombre": "CIRILO ANTONIO SELLAN CACERES",
+        "placa": "PAD1832",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "10,00 TN",
+        "longitud": "",
+        "cedula": "912661832",
+        "celular": "981939373",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 14:09:12",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-03 17:45:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "474": {
+        "codigo": "474",
+        "nombre": "EDISON PATRICIO MENA TOAQUIZA",
+        "placa": "TAA6390",
+        "compania": "TRANSAMIEC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "6,6",
+        "cedula": "5050152102",
+        "celular": "983121763",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "475": {
+        "codigo": "475",
+        "nombre": "RICHARD VLADIMIR CHISAG TOAPANTA",
+        "placa": "HCE0354",
+        "compania": "TRANSAMIEC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "10,00 TN",
+        "longitud": "6,6",
+        "cedula": "",
+        "celular": "995910377",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:05:48",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "478": {
+        "codigo": "478",
+        "nombre": "ERICK ALBERTO CARRIEL CHAVEZ",
+        "placa": "GBQ2463",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "SENCILLOS",
+        "status": "ACTIVO",
+        "tonelaje": "11,00 TN",
+        "longitud": "7",
+        "cedula": "1205993767",
+        "celular": "968837985",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "70": {
+        "codigo": "70",
+        "nombre": "EDGAR EUGENIO ANDRADE VILLALBA",
+        "placa": "PAC8768",
+        "compania": "COOP 18 DE NOVIEMBRE",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN",
+        "longitud": "",
+        "cedula": "1716068703",
+        "celular": "999303035",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "71": {
+        "codigo": "71",
+        "nombre": "RUBEN PUCHA",
+        "placa": "HBC7745",
+        "compania": "CABRERA QUITO",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0983025869/0990473565",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 14:19:32",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "120": {
+        "codigo": "120",
+        "nombre": "VICTOR BRAVO",
+        "placa": "PAE1110",
+        "compania": "DTIMEXPRESS",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "3,50 TN",
+        "longitud": "",
+        "cedula": "1752715241",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 22:10:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "250": {
+        "codigo": "250",
+        "nombre": "BYRON LAMAR",
+        "placa": "PCP7357",
+        "compania": "TRANSCUVIC",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "987644956",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "256": {
+        "codigo": "256",
+        "nombre": "HECTOR PILATASIG",
+        "placa": "PCA8279",
+        "compania": "SISATRANS S.A",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "5,00 TN",
+        "longitud": "5",
+        "cedula": "502857873",
+        "celular": "981009912",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:07:48",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:30:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "PROVINCIA ",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:29:47",
+                "destino": "MACHALA ",
+                "turno": "2025-09-08 14:30:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "282": {
+        "codigo": "282",
+        "nombre": "MARIO DIAZ",
+        "placa": "GSD1110",
+        "compania": "AVENTURTRANS S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "9,00 TN",
+        "longitud": "",
+        "cedula": "503491318",
+        "celular": "990227130",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "324": {
+        "codigo": "324",
+        "nombre": "DIEGO ARMANDO MUESES ACHICANOY",
+        "placa": "ABE3088",
+        "compania": "AVENTURTRANS S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN",
+        "longitud": "6.8",
+        "cedula": "503863466",
+        "celular": "984711382",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "337": {
+        "codigo": "337",
+        "nombre": "ERICK SALAZAR",
+        "placa": "GSS6137",
+        "compania": "TRANSREYCAS",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "1715238190",
+        "celular": "980312759",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 00:00:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:02:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:30:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "PROVINCIA ",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:28:53",
+                "destino": "VENTANAS ",
+                "turno": "2025-09-08 14:30:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "338": {
+        "codigo": "338",
+        "nombre": "WILSON TOCTAGUANO",
+        "placa": "HBA7812",
+        "compania": "TRANSCUVIC",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "9,00 TN",
+        "longitud": "",
+        "cedula": "1720768629",
+        "celular": "968477017",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 14:27:42",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "347": {
+        "codigo": "347",
+        "nombre": "DANIEL SALDAÑA",
+        "placa": "GBO8131",
+        "compania": "TRANSREYCAS",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6.0",
+        "cedula": "",
+        "celular": "981631209",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:11:44",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "azul",
+                "destino": "SANTA LUCIA ",
+                "observacion": "",
+                "turno": "2025-09-08 14:27:00",
+                "fecha": "2025-09-09 09:20:27"
+            }
+        ],
+        "asignado": true
+    },
+    "355": {
+        "codigo": "355",
+        "nombre": "PEDRO CHILES",
+        "placa": "TBF4919",
+        "compania": "DTIMEXPRESS",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "3,50 TN",
+        "longitud": "6.0",
+        "cedula": "",
+        "celular": "994173486",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "361": {
+        "codigo": "361",
+        "nombre": "EDWIN PASTUÑA",
+        "placa": "TAA6588",
+        "compania": "CITRAMORS",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "967532427",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:09:56",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "363": {
+        "codigo": "363",
+        "nombre": "VICENTE VIZCAINO",
+        "placa": "PBJ4069",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "5,00 TN",
+        "longitud": "6.0",
+        "cedula": "",
+        "celular": "980194891",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "369": {
+        "codigo": "369",
+        "nombre": "CARLOS CHISAGUANO",
+        "placa": "HBD3623",
+        "compania": "TOACASA",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN",
+        "longitud": "6.3",
+        "cedula": "1716901655",
+        "celular": "984850797",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:06:56",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "372": {
+        "codigo": "372",
+        "nombre": "ALEXIS MOROCHO",
+        "placa": "TBA8837",
+        "compania": "FRAYGUALLA S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "980974551",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "373": {
+        "codigo": "373",
+        "nombre": "LUIS ENRIQUE SOATUNSE MANOTOA",
+        "placa": "XAA3576",
+        "compania": "CITRAMORS",
+        "tipo": "SENCILLOS ",
+        "status": "ACTIVO",
+        "tonelaje": "10,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "987416848",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "PROVINCIA ",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:16:48",
+                "destino": "PORTOVIEJO ",
+                "turno": "2025-09-08 14:27:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "375": {
+        "codigo": "375",
+        "nombre": "SEGUNDO VARGAS",
+        "placa": "PDY1028",
+        "compania": "MARQUESA DE SOLANDA",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "5,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "990575442",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "376": {
+        "codigo": "376",
+        "nombre": "JOSE XAVIER FARINANGO ESPINOSA",
+        "placa": "PAE2266",
+        "compania": "DTIMEXPRESS",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "4.00",
+        "cedula": "1720759289",
+        "celular": "960704002",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "393": {
+        "codigo": "393",
+        "nombre": "JOSE NARANJO",
+        "placa": "PAE3434",
+        "compania": "YUCAILLA",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "5,00 TN",
+        "longitud": "",
+        "cedula": "954006300",
+        "celular": "998346117",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "399": {
+        "codigo": "399",
+        "nombre": "EFRAIN TAYUPANDA",
+        "placa": "PFH6623",
+        "compania": "TRANSCUVIC",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "963049809",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "434": {
+        "codigo": "434",
+        "nombre": "BRYAN OYOS",
+        "placa": "PAD1717",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "3,50 TN",
+        "longitud": "",
+        "cedula": "400586699",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "436": {
+        "codigo": "436",
+        "nombre": "OBD ELI URDANETA REQUENA",
+        "placa": "HBE1401",
+        "compania": "TRANSPORTE COMERCIAL DE CARGA PESADA S.A. TRACOPESA",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "5,00 TN",
+        "longitud": "",
+        "cedula": "400586699",
+        "celular": "968274486",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 12:03:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "azul",
+                "fecha": "2025-09-09 09:18:36",
+                "destino": "GYE ",
+                "turno": "2025-09-08 14:27:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "449": {
+        "codigo": "449",
+        "nombre": "ENNER ORTEGA / MAYRA MELENDEZ (CARGA HASTA MAXIMO 9 TON) ",
+        "placa": "PCI7671",
+        "compania": "COOP 18 DE NOVIEMBRE",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0969054059/0988892882",
+        "observaciones": "(CARGA HASTA MAXIMO 9 TON) ",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "454": {
+        "codigo": "454",
+        "nombre": "EDISON DANIEL VELEZ FRANCO (ZONA GYE Y CERCANAS)",
+        "placa": "GBO1800",
+        "compania": "TRANSCONTANCIA S.A",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "5",
+        "cedula": "951334994",
+        "celular": "960937406",
+        "observaciones": " (ZONA GYE Y CERCANAS)",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:12:03",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "455": {
+        "codigo": "455",
+        "nombre": "ANTHONY GAVILANEZ",
+        "placa": "GBN8154",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "942551565",
+        "celular": "994900970",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:08:53",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "456": {
+        "codigo": "456",
+        "nombre": "ALEXIS JAVIER ALDAZ CASTRO",
+        "placa": "GBP7137",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN",
+        "longitud": "7",
+        "cedula": "",
+        "celular": "993157456",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "458": {
+        "codigo": "458",
+        "nombre": "JOSE BLADIMIR SARCHI SARCHI",
+        "placa": "GBQ2553",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "4,00 TN",
+        "longitud": "5",
+        "cedula": "702423849",
+        "celular": "981196594",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 14:30:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "azul",
+                "fecha": "2025-09-09 09:24:52",
+                "destino": "LA TRONCAL ",
+                "turno": "2025-09-08 14:30:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "459": {
+        "codigo": "459",
+        "nombre": "PATRICIO TRUJILLO ",
+        "placa": "MAA6518",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "4,00 TN",
+        "longitud": "5",
+        "cedula": "1312039157",
+        "celular": "0980361479",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 12:02:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "interno ",
+                "color": "azul",
+                "fecha": "2025-09-04 14:13:36"
+            }
+        ],
+        "asignado": true
+    },
+    "460": {
+        "codigo": "460",
+        "nombre": "ALBERTO BAJAÑA ",
+        "placa": "GBP7138",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN",
+        "longitud": "7",
+        "cedula": "941139271",
+        "celular": "980312236",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "461": {
+        "codigo": "461",
+        "nombre": "EDWIN JEFFERSON LAMAR TORRES",
+        "placa": "GBO4204",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6",
+        "cedula": "1715399463",
+        "celular": "985767264",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "463": {
+        "codigo": "463",
+        "nombre": "JUAN CARLOS GOMEZ FUEREZ",
+        "placa": "PAE3476",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6",
+        "cedula": "1003550926",
+        "celular": "981541291",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "464": {
+        "codigo": "464",
+        "nombre": "ISRAEL JACINTO BURGOS NOBOA",
+        "placa": "GBP5832",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6",
+        "cedula": "926621285",
+        "celular": "939295802",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:12:34",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "467": {
+        "codigo": "467",
+        "nombre": "OMAR COLLAGUAZO",
+        "placa": "HAA4048",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "7",
+        "cedula": "1719954511",
+        "celular": "998248692",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "468": {
+        "codigo": "468",
+        "nombre": "ALEXIS ZAMBRANO",
+        "placa": "HAA4047",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "5,00 TN",
+        "longitud": "5",
+        "cedula": "",
+        "celular": "967877888",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "470": {
+        "codigo": "470",
+        "nombre": "HUGO FABRICIO IZA MASAPANTA",
+        "placa": "ABF5232",
+        "compania": "LASSCARGO",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6",
+        "cedula": "",
+        "celular": "959619057",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "471": {
+        "codigo": "471",
+        "nombre": "ROBERTO SALAZAR ",
+        "placa": "ABG8130",
+        "compania": "TRANSREYCAS S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "3,50 TN",
+        "longitud": "4",
+        "cedula": "1205232471",
+        "celular": "989451864",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:19:35",
+                "destino": "MATA DE CACAO ",
+                "turno": "2025-09-08 14:27:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "472": {
+        "codigo": "472",
+        "nombre": "JUAN ALDO MORENO LOPEZ",
+        "placa": "GTA7945",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "5",
+        "cedula": "929385219",
+        "celular": "939006015",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "476": {
+        "codigo": "476",
+        "nombre": "JORGE ACOSTA",
+        "placa": "HBE6617",
+        "compania": "FASTRACK- GROUP S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6",
+        "cedula": "940850167",
+        "celular": "982770112",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "477": {
+        "codigo": "477",
+        "nombre": "GILSON DANILO ROMAN APOLO",
+        "placa": "POV0183",
+        "compania": "TRANSCUVIC",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "3,00 TN",
+        "longitud": "",
+        "cedula": "704489314",
+        "celular": "986374038",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "481": {
+        "codigo": "481",
+        "nombre": "WILINGTON RIGOBERTO BRAVO GALEAS",
+        "placa": "HBE9877",
+        "compania": "TRANSARZUB COMPAÑIA DE TRANSPORTE S.A",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "5",
+        "cedula": "2100600028",
+        "celular": "939652936",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "482": {
+        "codigo": "482",
+        "nombre": "DENNIS ROLANDO CHUCAY LEON ",
+        "placa": "HBE9878",
+        "compania": "TRANSARZUB COMPAÑIA DE TRANSPORTE S.A",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "6,00 TN",
+        "longitud": "5",
+        "cedula": "1754337390",
+        "celular": "982727338",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "484": {
+        "codigo": "484",
+        "nombre": "DANNY GARCES MONTEZUNE ",
+        "placa": "PAD2087",
+        "compania": "COMPAÑÍA DE CARGA PESADA SAN SEBASTIÁN CARPENSANSE S.A. ",
+        "tipo": "PEQUEÑOS",
+        "status": "ACTIVO",
+        "tonelaje": "8,00 TN ",
+        "longitud": "",
+        "cedula": "202322517",
+        "celular": "987611539",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:06:24",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "123": {
+        "codigo": "123",
+        "nombre": "PEDRO REALPE",
+        "placa": "TBL9295",
+        "compania": "TRANSREYCAS",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "8,00 TN",
+        "longitud": "6",
+        "cedula": "",
+        "celular": "981604363",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "325": {
+        "codigo": "325",
+        "nombre": "IVAN GUATEMAL",
+        "placa": "PBB7882",
+        "compania": "ACEROTRANS",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.10",
+        "cedula": "92682205",
+        "celular": "981824708",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "352": {
+        "codigo": "352",
+        "nombre": "MARCO VINICIO PAZ ROVALINO",
+        "placa": "PDY2387",
+        "compania": "FRACTRUCKS",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "6,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "997403722",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:11:09",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "388": {
+        "codigo": "388",
+        "nombre": "JOSE LUIS GÓMEZ",
+        "placa": "PIR0951",
+        "compania": "CAZA CRUZ",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "4,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "985531906",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "432": {
+        "codigo": "432",
+        "nombre": "JEFFERSON POZO",
+        "placa": "PAB8108",
+        "compania": "HERNANDEZ ZAPATA",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "5,00 TN",
+        "longitud": "",
+        "cedula": "1004100614",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "438": {
+        "codigo": "438",
+        "nombre": "VICTOR DANIEL RODRIGUEZ",
+        "placa": "PAD1752",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "5,00 TN",
+        "longitud": "",
+        "cedula": "1712434396",
+        "celular": "987130457",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "440": {
+        "codigo": "440",
+        "nombre": "JUAN CARLOS GUERRERA",
+        "placa": "PFM3635",
+        "compania": "ECUATRANSPO CÍA. LTDA",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "6,80 TN",
+        "longitud": "",
+        "cedula": "1722927876",
+        "celular": "987891770",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "442": {
+        "codigo": "442",
+        "nombre": "MAIKEY ANTONIO MERA ONTANEDA",
+        "placa": "GNE0361",
+        "compania": "LALAFLETE S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "7,50 TN",
+        "longitud": "",
+        "cedula": "706632783",
+        "celular": "982597423",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "443": {
+        "codigo": "443",
+        "nombre": "FELIX VIZCAINO",
+        "placa": "GHS0186",
+        "compania": "LALAFLETE S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "4,50 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "997917930",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "444": {
+        "codigo": "444",
+        "nombre": "CARLOS ALFREDO MORAN PIZA",
+        "placa": "GSS7941",
+        "compania": "LALAFLETE S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "7,70 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "981025441",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "451": {
+        "codigo": "451",
+        "nombre": "DIEGO PAUL CHITO DE LA CRUZ",
+        "placa": "RBB1530",
+        "compania": "LOGISTICA Y TRANSPORTES PESADO BONILLA TRANSPORTESBONILLA S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6.0",
+        "cedula": "",
+        "celular": "994798663",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "462": {
+        "codigo": "462",
+        "nombre": "MICHAEL JACKSON CABREJO CARBO",
+        "placa": "RBA9034",
+        "compania": "LOGISTICA Y TRANSPORTES PESADO BONILLA TRANSPORTESBONILLA S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "6,00 TN",
+        "longitud": "6",
+        "cedula": "1207377530",
+        "celular": "960871156",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "480": {
+        "codigo": "480",
+        "nombre": "PEDRO JAVIER SILVA ESCOBAR",
+        "placa": "GBQ3236",
+        "compania": "LALAFLETE S.A.",
+        "tipo": "PEQUEÑOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "6,00 TN",
+        "longitud": "5",
+        "cedula": "",
+        "celular": "990509378",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "27": {
+        "codigo": "27",
+        "nombre": "LUIS GOMEZ",
+        "placa": "PAB2998",
+        "compania": "CAZA CRUZ",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "994787535",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "79": {
+        "codigo": "79",
+        "nombre": "FERNANDO GÓMEZ",
+        "placa": "PAA2501",
+        "compania": "CAZA CRUZ",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "989205752",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "106": {
+        "codigo": "106",
+        "nombre": "JOSE LUIS CARPIO",
+        "placa": "PAA2506",
+        "compania": "SILCAHE",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "939291086",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "107": {
+        "codigo": "107",
+        "nombre": "JAIRO SOLANO",
+        "placa": "PAB2914",
+        "compania": "SILCAHE",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "1727549436",
+        "celular": "990306396",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "284": {
+        "codigo": "284",
+        "nombre": "ANGEL CENTENO ",
+        "placa": "PBT5883",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "504126772",
+        "celular": "0995939187",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-09 09:13:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "PROVINCIA ",
+                "color": "rojo",
+                "fecha": "2025-09-09 09:14:41",
+                "destino": "CUENCA ",
+                "turno": "2025-09-09 09:13:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "429": {
+        "codigo": "429",
+        "nombre": "SERGIO ORTEGA",
+        "placa": "PAB5662",
+        "compania": "CARFRICAL S.A.",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "1752126720",
+        "celular": "997205857",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "431": {
+        "codigo": "431",
+        "nombre": "STALIN PILA",
+        "placa": "PAE2511",
+        "compania": "CARFRICAL S.A.",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "1721885083",
+        "celular": "998232211",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "446": {
+        "codigo": "446",
+        "nombre": "WALTER LAVAYEN",
+        "placa": "UBA9981",
+        "compania": "LALAFLETE S.A.",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "18,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "980153926",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "450": {
+        "codigo": "450",
+        "nombre": "EVERSON ADRIAN SIERRA GARCIA",
+        "placa": "HAA4075",
+        "compania": "LOGISTICA Y TRANSPORTES PESADO BONILLA TRANSPORTESBONILLA S.A.",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "8.0",
+        "cedula": "925707564",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "453": {
+        "codigo": "453",
+        "nombre": "EVERSON ADRIAN SIERRA GARCIA",
+        "placa": "HAA4075",
+        "compania": "LOGISTICA Y TRANSPORTES PESADO BONILLA TRANSPORTESBONILLA S.A.",
+        "tipo": "MULAS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "8.0",
+        "cedula": "925707564",
+        "celular": "988189208",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "6": {
+        "codigo": "6",
+        "nombre": "DANILO CENTENO",
+        "placa": "CAE0767",
+        "compania": "LOPEZEXPRESS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.00",
+        "cedula": "",
+        "celular": "983277352",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "34": {
+        "codigo": "34",
+        "nombre": "ALEXIS FERNANDO LLOACANA TROYA",
+        "placa": "XAA1497",
+        "compania": "LOPEZEXPRESS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.00",
+        "cedula": "1755059506",
+        "celular": "987260886",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "59": {
+        "codigo": "59",
+        "nombre": "WILLIAM SALAZAR",
+        "placa": "PAC6052",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "996323259",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "61": {
+        "codigo": "61",
+        "nombre": "FREDDY SALAZAR",
+        "placa": "PAA8486",
+        "compania": "TRANSCUVIC",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "62": {
+        "codigo": "62",
+        "nombre": "DARIO CAIZA",
+        "placa": "ICH0315",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "8.0",
+        "cedula": "",
+        "celular": "983203462",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "99": {
+        "codigo": "99",
+        "nombre": "FABIAN LLOACANA",
+        "placa": "MBB6196",
+        "compania": "LOPEZEXPRESS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "939166813",
+        "observaciones": "Esta unidad podra coger turno solo bajo requerimiento",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "113": {
+        "codigo": "113",
+        "nombre": "ALEX TORRES",
+        "placa": "XAA1989",
+        "compania": "LOPEZEXPRESS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.00",
+        "cedula": "",
+        "celular": "995558446",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "130": {
+        "codigo": "130",
+        "nombre": "HENRY ROSERO",
+        "placa": "PAB5468",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "963200790",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:07:39",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "176": {
+        "codigo": "176",
+        "nombre": "CARLOS SALAZAR",
+        "placa": "PAB9224",
+        "compania": "SALENZUL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "2390018943001",
+        "celular": "967044990",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "178": {
+        "codigo": "178",
+        "nombre": "ERWIN ROJAS",
+        "placa": "PIY0246",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "591715917001",
+        "celular": "995463823",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "182": {
+        "codigo": "182",
+        "nombre": "FAUSTO TAPIA",
+        "placa": "XAA1656",
+        "compania": "ALHERTTRUCKS S.A",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "503515579",
+        "celular": "992671928",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "183": {
+        "codigo": "183",
+        "nombre": "EDGAR ROLANDO LOPEZ VINUEZA",
+        "placa": "XAA1787",
+        "compania": "ALHERTTRUCKS S.A",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "201510666",
+        "celular": "998704350",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "186": {
+        "codigo": "186",
+        "nombre": "ALEXANDER NOGALES",
+        "placa": "PAB7759",
+        "compania": "TRANSMORESAL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "2015510666",
+        "celular": "995355863",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "187": {
+        "codigo": "187",
+        "nombre": "EDGAR AMABLE ANDRADE ANDRADE",
+        "placa": "JBA1168",
+        "compania": "LOPEZEXPRESS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.00",
+        "cedula": "504000001",
+        "celular": "988123045",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "192": {
+        "codigo": "192",
+        "nombre": "JAVIER LUNA",
+        "placa": "PAB2855",
+        "compania": "CAZA CRUZ",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "20,00 TN",
+        "longitud": "",
+        "cedula": "1715843775",
+        "celular": "992001576",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "281": {
+        "codigo": "281",
+        "nombre": "EDISON ROSAS",
+        "placa": "PBC6327",
+        "compania": "COMPAÑIA DE TRANSPORTES PESADOS OLIMPICA INTERNACIONAL S.A",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "8.0",
+        "cedula": "501788731",
+        "celular": "999868454",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "312": {
+        "codigo": "312",
+        "nombre": "JOSE DAVID NARVAEZ CARDENAS",
+        "placa": "AAA6349",
+        "compania": "1000TIÑOYHNOS",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "8.0",
+        "cedula": "300986940",
+        "celular": "969456008",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "390": {
+        "codigo": "390",
+        "nombre": "WALTER LAAZ",
+        "placa": "PAB5871",
+        "compania": "LOPEZEXPRESS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.00",
+        "cedula": "1307831659",
+        "celular": "987303525",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "405": {
+        "codigo": "405",
+        "nombre": "JHON ISRAELL SALAZAR HERRERA",
+        "placa": "CAA2846",
+        "compania": "ECUTRANS",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "1726458852",
+        "celular": "982779687",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "430": {
+        "codigo": "430",
+        "nombre": "FABIAN TOAPANTA",
+        "placa": "PAB4580",
+        "compania": "CARFRICAL S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "",
+        "cedula": "921546545",
+        "celular": "994877223",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "445": {
+        "codigo": "445",
+        "nombre": "HECTOR MENDOZA",
+        "placa": "GRW2044",
+        "compania": "LALAFLETE S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "10,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "447": {
+        "codigo": "447",
+        "nombre": "PLUTARCO PARRALES",
+        "placa": "GRW0203",
+        "compania": "LALAFLETE S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "11,00 TN",
+        "longitud": "",
+        "cedula": "",
+        "celular": "992370718",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "452": {
+        "codigo": "452",
+        "nombre": "LUIS FERNANDO CUSME YEPEZ",
+        "placa": "XAA2300",
+        "compania": "LOGISTICA Y TRANSPORTES PESADO BONILLA TRANSPORTESBONILLA S.A.",
+        "tipo": "SENCILLOS",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "12,00 TN",
+        "longitud": "6.9",
+        "cedula": "1208903706",
+        "celular": "980286965",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT31": {
+        "codigo": "PT31",
+        "nombre": "BRYAN REVELO",
+        "placa": "PAB3885",
+        "compania": "TRANSDESEX CIA. LTDA.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1003047923",
+        "celular": "988644803",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT32": {
+        "codigo": "PT32",
+        "nombre": "EDWIN MONTENEGRO",
+        "placa": "PAB2460",
+        "compania": "TRANSDESEX CIA. LTDA.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1310938533",
+        "celular": "992331667",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT37": {
+        "codigo": "PT37",
+        "nombre": "LENIN REVELO",
+        "placa": "PAB5518",
+        "compania": "TRANSDESEX CIA. LTDA.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "401460944",
+        "celular": "964201177",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:03:56",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "interno ",
+                "color": "azul",
+                "destino": "Guayas ",
+                "observacion": "",
+                "turno": "2025-09-03 09:03:56",
+                "fecha": "2025-09-03 11:23:05"
+            }
+        ],
+        "asignado": true
+    },
+    "PT40": {
+        "codigo": "PT40",
+        "nombre": "FAUSTO TAPIA",
+        "placa": "XCA0403",
+        "compania": "ALHERTTRUCKS S.A",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "99267192",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT43": {
+        "codigo": "PT43",
+        "nombre": "LUIS TENORIO",
+        "placa": "IAH0883",
+        "compania": "CIATRANSPECEA S.A.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "994614456",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT47": {
+        "codigo": "PT47",
+        "nombre": "ANÍBAL SÁNCHEZ",
+        "placa": "PAB3224",
+        "compania": "CAZA CRUZ",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1714328497",
+        "celular": "988771019",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "PT48": {
+        "codigo": "PT48",
+        "nombre": "JOSE PUPIALES",
+        "placa": "PAE2835",
+        "compania": "TRANSDESEX CIA. LTDA.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "967921377",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 11:59:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "destino": "Cuenca ",
+                "observacion": "",
+                "turno": "2025-09-04 11:59:00",
+                "fecha": "2025-09-05 11:49:14"
+            }
+        ],
+        "asignado": true
+    },
+    "T01": {
+        "codigo": "T01",
+        "nombre": "SANTIAGO SILVA",
+        "placa": "PAA2321",
+        "compania": "SILCAHE",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "990449913",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T02": {
+        "codigo": "T02",
+        "nombre": "LUIS CHOTO",
+        "placa": "PAA1175",
+        "compania": "SILCAHE",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "980035876",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T20": {
+        "codigo": "T20",
+        "nombre": "LUIS RODRIGO UGSHA CHUSIN",
+        "placa": "PBY9317",
+        "compania": "SILCAHE",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "995358748",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T53": {
+        "codigo": "T53",
+        "nombre": "XAVIER ZAPATA",
+        "placa": "AFS0990",
+        "compania": "COMPAÑIA DE TRANSPORTES PESADOS OLIMPICA INTERNACIONAL S.A",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "30,00 TN",
+        "longitud": "12",
+        "cedula": "502285042",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T90": {
+        "codigo": "T90",
+        "nombre": "FRANKLIN GARCIA",
+        "placa": "GSQ9812",
+        "compania": "COMPAÑÍA DE TRANSPORTE DE CARGA PESADA EDISON LENIN VR S.A.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "979639546",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T91": {
+        "codigo": "T91",
+        "nombre": "DOUGLAS BUSTOS",
+        "placa": "GBP4211",
+        "compania": "COMPAÑÍA DE TRANSPORTE DE CARGA PESADA EDISON LENIN VR S.A.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "979153900",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T97": {
+        "codigo": "T97",
+        "nombre": "MANUEL CHALCO",
+        "placa": "PAB1517",
+        "compania": "CARFRICAL S.A.",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "1724170491",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T98": {
+        "codigo": "T98",
+        "nombre": "FERNADO SAIGUA",
+        "placa": "PAD1708",
+        "compania": "COMPAÑIA NACIONAL E INTERNACIONAL DE CARGA PESADA SUR COMNAINCARPES S.A",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T101": {
+        "codigo": "T101",
+        "nombre": "JUAN ALEJANDRO ESPINOZA DELGADO",
+        "placa": "LCK0845",
+        "compania": "TRANSPORTE DE CARGA PESADA JUAN ESPINOSA DELGADO TRANS&JAED S.A",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "985783768",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "T102": {
+        "codigo": "T102",
+        "nombre": "JOSE BENIGNO GUASGUA QUISHPE",
+        "placa": "LAA3153",
+        "compania": "TRANSPORTE DE CARGA PESADA JUAN ESPINOSA DELGADO TRANS&JAED S.A",
+        "tipo": "TRAILERES",
+        "status": "BAJO REQUERIMIENTO",
+        "tonelaje": "33,00 TN",
+        "longitud": "12",
+        "cedula": "",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P53": {
+        "codigo": "P53",
+        "nombre": "ALEX VALLADARES",
+        "placa": "IAA1739",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "MULAS ",
+        "status": "",
+        "tonelaje": "20,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0995463823",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:00:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Interno",
+                "color": "rojo",
+                "fecha": "2025-09-03 13:06:53"
+            }
+        ],
+        "asignado": true
+    },
+    "286": {
+        "codigo": "286",
+        "nombre": "PAUL ARMAS",
+        "placa": "PAB8116",
+        "compania": "TRANSDESEX CIA. LTDA.",
+        "tipo": "MULAS ",
+        "status": "ACTIVO ",
+        "tonelaje": "20,00 TN ",
+        "longitud": "",
+        "cedula": "503906281",
+        "celular": "0984893827",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:02:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:26:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "azul",
+                "destino": "",
+                "observacion": "",
+                "turno": "2025-09-08 14:26:00",
+                "fecha": "2025-09-03 11:29:27"
+            }
+        ],
+        "asignado": true
+    },
+    "228": {
+        "codigo": "228",
+        "nombre": "XAVIER MUÑOZ",
+        "placa": "PCB8217",
+        "compania": "GUADALEST",
+        "tipo": "SENCILLOS ",
+        "status": "ACTIVO",
+        "tonelaje": "12,00 TN",
+        "longitud": "7.0",
+        "cedula": "201990959",
+        "celular": "0990666682",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:00:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "azul",
+                "destino": "",
+                "observacion": "",
+                "turno": "2025-09-03 09:00:00",
+                "fecha": "2025-09-09 09:17:40"
+            }
+        ],
+        "asignado": true
+    },
+    "P83": {
+        "codigo": "P83",
+        "nombre": "CARLOS  ENRIQUE FRANCO VERA ",
+        "placa": "GBP7322",
+        "compania": "TRANSCARMADE S.A ",
+        "tipo": "PEQUEÑOS ",
+        "status": "",
+        "tonelaje": "6,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0985274013",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:06:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-04 12:02:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "fecha": "2025-09-04 14:14:12"
+            }
+        ],
+        "asignado": true
+    },
+    "P93": {
+        "codigo": "P93",
+        "nombre": "JOSE DAVID VILLAMAR PICO ",
+        "placa": "PAE3446",
+        "compania": "TRANSCARMADE S.A ",
+        "tipo": "PEQUEÑOS ",
+        "status": "",
+        "tonelaje": "6,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0983121763",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:06:00",
+                "salida": null
+            },
+            {
+                "entrada": "2025-09-08 14:27:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "INTERNO ",
+                "color": "azul",
+                "fecha": "2025-09-09 09:22:33",
+                "destino": "GYE ",
+                "turno": "2025-09-08 14:27:00",
+                "observacion": ""
+            }
+        ],
+        "asignado": true
+    },
+    "P86": {
+        "codigo": "P86",
+        "nombre": "JONATHAN STEVEN IBARRA BERMELLO ",
+        "placa": "GBP9994",
+        "compania": "TRANSCARMADE S.A ",
+        "tipo": "PEQUEÑOS ",
+        "status": "",
+        "tonelaje": "8,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0992777274",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:06:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P92": {
+        "codigo": "P92",
+        "nombre": "MODESTO EMANUEL MACIAS RAMIREZ ",
+        "placa": "EAA1760 ",
+        "compania": "TRANSCARMADE S.A ",
+        "tipo": "PEQUEÑOS ",
+        "status": "",
+        "tonelaje": "6,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0961345927",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-03 09:06:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P69": {
+        "codigo": "P69",
+        "nombre": "HECTOR CANDELEJO ",
+        "placa": "GBP9483",
+        "compania": "COMPAÑIA DE TRANSPORTE LIVIANO PARA EL DESARR",
+        "tipo": "PEQUEÑOS ",
+        "status": "",
+        "tonelaje": "3,50 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0998376179",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 12:08:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P85": {
+        "codigo": "P85",
+        "nombre": "EDWIN GEOVANNY MINA VILLALVA ",
+        "placa": "GBP9892",
+        "compania": "TRANSCARMADE S.A ",
+        "tipo": "PEQUEÑOS ",
+        "status": "",
+        "tonelaje": "8,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0968985484",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-04 12:08:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [
+            {
+                "texto": "Provincia ",
+                "color": "rojo",
+                "destino": "",
+                "observacion": "",
+                "turno": "2025-09-04 12:08:00",
+                "fecha": "2025-09-04 14:14:32"
+            }
+        ],
+        "asignado": true
+    },
+    "T105": {
+        "codigo": "T105",
+        "nombre": "JOSE ROMERO ",
+        "placa": "HAA5380 ",
+        "compania": "LOGISTICA TRANSFLOMAR S.A.",
+        "tipo": "TRAILERES ",
+        "status": "",
+        "tonelaje": "33,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-09 09:05:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P61": {
+        "codigo": "P61",
+        "nombre": "VICTOR MAILA ",
+        "placa": "PCF8553",
+        "compania": "TRANSPORSAC S.A.",
+        "tipo": "MULAS ",
+        "status": "",
+        "tonelaje": "20,00TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "09985449669",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-09 09:05:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "479": {
+        "codigo": "479",
+        "nombre": "CHRISTIAN SANTIAGO LAMAR CHISAGUANO",
+        "placa": "PAE4147",
+        "compania": "AVENTUTRANS ",
+        "tipo": "MULAS ",
+        "status": "",
+        "tonelaje": "20,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "09855558521",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-09 09:05:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P94": {
+        "codigo": "P94",
+        "nombre": "ANGEL SISA ",
+        "placa": "PAE4589",
+        "compania": "TRANSMORESAL S,A ",
+        "tipo": "MULAS ",
+        "status": "",
+        "tonelaje": "18,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0980758756",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-09 09:05:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P95": {
+        "codigo": "P95",
+        "nombre": "JHON JAKSON ALARCON YANES",
+        "placa": "GBO8753",
+        "compania": "TRANSCARMADE S.A",
+        "tipo": "PEQUEÑOS",
+        "status": "",
+        "tonelaje": "8,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0985973208",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-09 09:05:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    },
+    "P13": {
+        "codigo": "P13",
+        "nombre": "RAUL SANTAFE",
+        "placa": "BBW0047",
+        "compania": "AVENTURTRANS S.A.",
+        "tipo": "SENCILLOS",
+        "status": "",
+        "tonelaje": "12,00 TN ",
+        "longitud": "",
+        "cedula": "",
+        "celular": "0982012921",
+        "observaciones": "",
+        "turnos": [
+            {
+                "entrada": "2025-09-09 09:05:00",
+                "salida": null
+            }
+        ],
+        "asignaciones": [],
+        "asignado": false
+    }
+}
